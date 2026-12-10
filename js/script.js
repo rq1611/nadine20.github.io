@@ -110,9 +110,11 @@ $("#lightbox").addEventListener("click", (event) => {
   if (event.target.id === "lightbox") closeLightbox();
 });
 
-// ===== BACKGROUND MUSIC: AUTOPLAY + LOOP =====
+// ===== BACKGROUND MUSIC: WELCOME BUTTON + LOOP =====
 const music = $("#bgMusic");
 const musicBtn = $("#musicBtn");
+const musicWelcome = $("#musicWelcome");
+const startMusicWelcome = $("#startMusicWelcome");
 let musicOn = false;
 let musicWasManuallyPaused = false;
 
@@ -122,26 +124,21 @@ function updateMusicButton() {
 }
 
 async function startBackgroundMusic() {
-  if (musicOn || musicWasManuallyPaused) return;
   try {
     await music.play();
     musicOn = true;
+    musicWasManuallyPaused = false;
     updateMusicButton();
+    musicWelcome.classList.add("is-closing");
+    window.setTimeout(() => { musicWelcome.hidden = true; }, 350);
   } catch (error) {
-    // Browser sering memblokir autoplay bersuara sebelum ada interaksi pengguna.
-    // Coba lagi otomatis saat pengunjung pertama kali menyentuh/menekan halaman.
+    // Jika browser gagal memutar audio, pemberitahuan tetap tampil agar bisa dicoba lagi.
+    startMusicWelcome.innerHTML = "Coba Putar Musik Lagi <span>↻</span>";
   }
 }
 
-// Coba putar langsung saat halaman dibuka.
-startBackgroundMusic();
-
-// Jika autoplay diblokir browser, mulai pada interaksi pertama di halaman.
-["pointerdown", "touchstart", "keydown"].forEach((eventName) => {
-  document.addEventListener(eventName, () => {
-    if (!musicOn && !musicWasManuallyPaused) startBackgroundMusic();
-  }, { once: true, passive: true });
-});
+// Pengunjung menekan tombol pembuka terlebih dahulu agar musik diizinkan browser.
+startMusicWelcome.addEventListener("click", startBackgroundMusic);
 
 musicBtn.addEventListener("click", async () => {
   if (!musicOn) {
@@ -151,7 +148,8 @@ musicBtn.addEventListener("click", async () => {
       musicOn = true;
       updateMusicButton();
     } catch {
-      musicBtn.innerHTML = "♫ <span>Tap again</span>";
+      musicWelcome.hidden = false;
+      musicWelcome.classList.remove("is-closing");
     }
   } else {
     music.pause();

@@ -371,3 +371,16 @@ main{height:100svh;position:relative;overflow:hidden;padding-bottom:82px}
  .gift-lock-message,.gift-unlocked-message{padding:12px}
  .location-note{font-size:9px}
 }
+
+/* ===== WELCOME SCREEN: TAP TO START THE BIRTHDAY MUSIC ===== */
+.music-welcome{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;padding:22px;background:rgba(55,38,22,.48);backdrop-filter:blur(9px);opacity:1;transition:opacity .35s ease}
+.music-welcome[hidden]{display:none}
+.music-welcome.is-closing{opacity:0;pointer-events:none}
+.music-welcome-card{width:min(100%,440px);padding:38px 30px 32px;text-align:center;background:var(--paper,#fffdf5);border:1px solid #e9d9b9;border-radius:28px;box-shadow:0 25px 80px rgba(45,30,15,.24);animation:welcomePop .55s cubic-bezier(.2,.8,.2,1) both}
+.music-welcome-flower{display:block;margin-bottom:12px;color:#bd8728;font-size:35px;letter-spacing:9px}
+.music-welcome-card h2{margin:8px 0 12px;color:var(--cocoa,#493321);font:600 clamp(30px,7vw,39px) "Playfair Display",serif}
+.music-welcome-card>p:not(.eyebrow){margin:0 auto 20px;max-width:340px;color:var(--muted,#8c7861);font-size:14px;line-height:1.8}
+.music-welcome-card .primary-btn{justify-content:center;margin:5px 0 13px;width:100%;font-size:14px}
+.music-welcome-card small{display:block;color:#a08d73;font-size:10px;letter-spacing:.04em}
+@keyframes welcomePop{from{opacity:0;transform:translateY(18px) scale(.96)}to{opacity:1;transform:translateY(0) scale(1)}}
+@media(max-width:480px){.music-welcome-card{padding:32px 22px 27px;border-radius:23px}.music-welcome-card>p:not(.eyebrow){font-size:13px}}
