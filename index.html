@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff8e8">
+  <meta name="description" content="A little birthday garden made with love for Nadine's 20th birthday.">
+  <title>For Nadine — A Little Birthday Garden ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"><span>✿</span><span>♡</span><span>✧</span><span>❀</span><span>♡</span></div>
+  <header class="topbar">
+    <a class="brand" href="#home">little garden <span>♡</span></a>
+    <div class="topbar-center">A BIRTHDAY STORY FOR NADINE</div>
+    <button class="music-btn" id="musicBtn" aria-label="Putar musik">♫ <span>Music</span></button>
+  </header>
+
+  <main>
+    <section class="hero section story-slide is-active" id="home" data-slide="0" aria-label="Halaman 1: Ucapan pembuka">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">A SPECIAL DAY FOR A SPECIAL SOUL</p>
+        <h1>Happy 20th<br><em>Birthday, Nadine!</em></h1>
+        <p class="hero-text">Dua dekade cerita, tawa, dan hal-hal kecil yang membuat dunia jadi lebih berwarna. Hari ini, satu halaman baru dimulai khusus untukmu. ♡</p>
+        <button class="primary-btn" id="heroNext">Buka hadiah kecil ini <span>↗</span></button>
+        <div class="signature">made with warm wishes · Rifqi</div>
+      </div>
+      <div class="hero-art reveal">
+        <div class="sun-sticker">twenty<br><b>♡</b></div>
+        <div class="photo-frame hero-frame"><img src="img/foto-1.webp" alt="Ilustrasi avatar bergaya anime untuk Nadine"><span>our birthday girl ✿</span></div>
+        <span class="doodle d1">✿</span><span class="doodle d2">♡</span><span class="doodle d3">✧</span>
+        <button class="gift-3d" id="gift3d" aria-label="Sentuh hadiah 3D untuk kejutan"><span class="gift-lid"></span><span class="gift-box"></span><span class="gift-ribbon"></span><span class="gift-bow">∞</span><span class="gift-sparkle">✦</span></button>
+      </div>
+    </section>
+
+    <section class="wish-strip story-slide" id="wishes" data-slide="1" aria-label="Halaman 2: Harapan untuk Nadine">
+      <div class="wish-content">
+        <span class="wish-flower">✿</span>
+        <p class="eyebrow">A NEW CHAPTER BEGINS</p>
+        <h2>Twenty looks<br><em>lovely on you.</em></h2>
+        <p>Semoga hari-harimu dipenuhi hal-hal sederhana yang membuatmu tersenyum. Semoga langkahmu selalu menemukan jalan, bahkan ketika dunia terasa sedikit membingungkan.</p>
+        <p class="wish-quote">“Jangan pernah merasa tertinggal. Setiap orang punya waktunya sendiri untuk mekar.”</p>
+        <span class="wish-flower">✿</span>
+      </div>
+    </section>
+
+    <section class="section letter-section story-slide" id="letter" data-slide="2" aria-label="Halaman 3: Surat rahasia">
+      <div class="section-heading reveal"><p class="eyebrow">A LITTLE NOTE FOR YOU</p><h2>Something from<br><em>the heart</em></h2></div>
+      <div class="envelope-wrap reveal">
+        <button class="envelope" id="openLetter" aria-label="Buka surat rahasia">
+          <span class="env-flap"></span><span class="env-heart">♡</span><span class="env-label">open me, please</span>
+        </button>
+        <p class="hint">psst... ada pesan kecil yang menunggumu. klik amplopnya!</p>
+      </div>
+      <article class="letter-card" id="letterCard" hidden>
+        <button class="close-letter" id="closeLetter" aria-label="Tutup surat">×</button>
+        <p class="eyebrow">DEAR NADINE,</p>
+        <h3>Untuk perjalanan baru di usia 20. ♡</h3>
+        <p>Selamat ulang tahun yang ke-20, Nadine!</p>
+        <p>Semoga di usia yang baru ini, kamu semakin dekat dengan hal-hal yang selama ini kamu impikan. Semoga langkahmu selalu diberi kemudahan, hatimu diberi ketenangan, dan kamu selalu dikelilingi orang-orang yang tulus menyayangimu.</p>
+        <p>Terima kasih sudah menjadi bagian dari cerita dan momen-momen sederhana yang ternyata punya arti. Jangan terlalu keras pada diri sendiri, ya. Kamu tidak harus selalu hebat setiap hari. Beristirahatlah saat lelah, rayakan hal-hal kecil, dan jangan lupa bahwa kamu sudah berjalan sejauh ini.</p>
+        <p>Semoga tahun ini membawa lebih banyak tawa, kesempatan baik, keberanian untuk mencoba, dan kenangan yang kelak ingin kamu ceritakan lagi. Tetap jadi Nadine dengan segala keunikanmu.</p>
+        <p class="letter-sign">Dari seseorang yang selalu mendoakanmu - <b>Rifqi</b> ♡</p>
+      </article>
+    </section>
+
+    <section class="section gallery-section story-slide" id="gallery" data-slide="3" aria-label="Halaman 4: Galeri kenangan">
+      <div class="section-heading reveal"><p class="eyebrow">LITTLE PIECES OF YOU</p><h2>A tiny <em>memory book</em></h2><p>Enam potongan kecil yang menyimpan banyak cerita. Klik fotonya untuk melihat lebih dekat!</p></div>
+      <div class="gallery-grid">
+        <button class="memory-card tilt reveal" data-photo="img/foto-2.webp" data-caption="duckie says hi!"><img src="img/foto-2.webp" alt="Nadine dengan aksesori bebek kecil"><span class="tape"></span><b>duckie says hi!</b><small>♡ a little silly moment</small></button>
+        <button class="memory-card tilt reveal" data-photo="img/foto-3.webp" data-caption="pink day, happy day"><img src="img/foto-3.webp" alt="Nadine memakai sweater merah muda"><span class="tape"></span><b>pink day, happy day</b><small>♡ stay cozy</small></button>
+        <button class="memory-card tilt reveal" data-photo="img/foto-4.webp" data-caption="two cute moods"><img src="img/foto-4.webp" alt="Kolase dua ekspresi Nadine"><span class="tape"></span><b>two cute moods</b><small>♡ double the cuteness</small></button>
+        <button class="memory-card tilt reveal" data-photo="img/foto-5.webp" data-caption="a day to remember"><img src="img/foto-5.webp" alt="Foto bersama teman-teman di rooftop"><span class="tape"></span><b>a day to remember</b><small>♡ good people, good times</small></button>
+        <button class="memory-card tilt reveal" data-photo="img/foto-6.webp" data-caption="little peace sign"><img src="img/foto-6.webp" alt="Nadine memakai hijab putih dan berkacamata"><span class="tape"></span><b>little peace sign</b><small>♡ keep shining</small></button>
+        <div class="memory-card art-card reveal"><div class="art-inner"><span>✿</span><strong>20</strong><span>new chapter,<br>same lovely you</span><i>♡</i></div><b>your next chapter</b><small>♡ the best is yet to come</small></div>
+      </div>
+    </section>
+
+    <section class="section game-section story-slide" id="game" data-slide="4" aria-label="Halaman 5: Mini game">
+      <div class="game-card reveal">
+        <div class="game-spark">✧ ✿ ✧</div><p class="eyebrow">A TINY BIRTHDAY GAME</p><h2>Catch the <em>little stars!</em></h2>
+        <p>Bantu kumpulkan 5 bintang untuk membuka kejutan kecil.</p>
+        <div class="game-stats"><span>Stars collected</span><b id="score">0 / 5</b></div>
+        <div class="star-field" id="starField"><button class="star" aria-label="Ambil bintang">✦</button></div>
+        <p class="game-hint" id="gameHint">Klik bintangnya untuk mulai bermain ✨</p>
+        <div class="surprise" id="surprise" hidden>🎉 Yeay! Semoga semua harapan baikmu menemukan jalannya. Happy birthday, Nadine! ♡</div>
+        <button class="secondary-btn" id="resetGame">Main lagi</button>
+      </div>
+    </section>
+
+     
+    <section class="section memory-game-section story-slide" id="memory-game" data-slide="5" aria-label="Halaman 6: Permainan memory match">
+      <div class="memory-game-card">
+        <p class="eyebrow">ONE MORE LITTLE GAME</p>
+        <h2>Find the <em>matching pairs!</em></h2>
+        <p class="memory-game-intro">Buka dua kartu sekaligus dan temukan tiga pasangan yang sama. Siap, Nadine?</p>
+        <div class="memory-game-status"><span id="matchStatus">Pairs found</span><b id="matchScore">0 / 3</b></div>
+        <div class="memory-board" id="memoryBoard" aria-label="Kartu permainan mencocokkan pasangan">
+          <button class="memory-tile" data-pair="flower" aria-label="Buka kartu 1"><span class="tile-inner"><span class="tile-front">?</span><span class="tile-back">✿</span></span></button>
+          <button class="memory-tile" data-pair="star" aria-label="Buka kartu 2"><span class="tile-inner"><span class="tile-front">?</span><span class="tile-back">✦</span></span></button>
+          <button class="memory-tile" data-pair="heart" aria-label="Buka kartu 3"><span class="tile-inner"><span class="tile-front">?</span><span class="tile-back">♡</span></span></button>
+          <button class="memory-tile" data-pair="heart" aria-label="Buka kartu 4"><span class="tile-inner"><span class="tile-front">?</span><span class="tile-back">♡</span></span></button>
+          <button class="memory-tile" data-pair="flower" aria-label="Buka kartu 5"><span class="tile-inner"><span class="tile-front">?</span><span class="tile-back">✿</span></span></button>
+          <button class="memory-tile" data-pair="star" aria-label="Buka kartu 6"><span class="tile-inner"><span class="tile-front">?</span><span class="tile-back">✦</span></span></button>
+        </div>
+        <p class="memory-game-hint" id="memoryHint">Pilih dua kartu untuk memulai permainan.</p>
+        <div class="memory-win" id="memoryWin" hidden>
+          <span>🎉 ✨ 🎉</span>
+          <h3>You did it, birthday girl!</h3>
+          <p>Nadine, semoga hidupmu juga dipenuhi pasangan hal baik: doa dan harapan, usaha dan kesempatan, serta tawa dan orang-orang yang menyayangimu.</p>
+        </div>
+        <button class="secondary-btn" id="resetMemory">Acak dan main lagi</button>
+      </div>
+    </section>
+
+
+    <section class="section catch-game-section story-slide" id="catch-game" data-slide="6" aria-label="Halaman 8: Catch the love">
+      <div class="catch-card">
+        <p class="eyebrow">A TINY ARCADE FOR YOU</p>
+        <h2>Catch the <em>good things!</em></h2>
+        <p class="catch-intro">Sentuh hati dan bintang yang muncul. Kumpulkan 10 kebaikan untuk membuka pesan rahasia!</p>
+        <div class="catch-score">Collected <b id="catchScore">0 / 10</b></div>
+        <div class="catch-arena" id="catchArena" aria-label="Area permainan menangkap hati dan bintang">
+          <span class="catch-orbit orbit-one"></span><span class="catch-orbit orbit-two"></span>
+          <button class="catch-target target-a" data-catch="1" aria-label="Tangkap hati">♡</button>
+          <button class="catch-target target-b" data-catch="1" aria-label="Tangkap bintang">✦</button>
+          <button class="catch-target target-c" data-catch="1" aria-label="Tangkap bunga">✿</button>
+        </div>
+        <p class="catch-hint" id="catchHint">Ayo, Nadine! Sentuh simbol yang bergerak. ✨</p>
+        <div class="catch-win" id="catchWin" hidden>
+          <h3>Look how much light you carry!</h3>
+          <p>Semoga kamu selalu dikelilingi hal-hal baik. Dan kalau suatu hari terasa berat, semoga kamu ingat bahwa kamu sudah melewati banyak hal untuk sampai di sini. Kamu hebat, Nadine. ♡</p>
+        </div>
+        <button class="secondary-btn" id="resetCatch">Main lagi</button>
+      </div>
+    </section>
+
+    <section class="section real-gift-section story-slide" id="real-gift" data-slide="7" aria-label="Halaman 9: Hadiah nyata dari Rifqi">
+      <div class="real-gift-card">
+        <p class="eyebrow">A REAL-LIFE SURPRISE</p>
+        <div class="real-gift-scene" id="realGiftScene">
+          <button class="real-gift-box" id="realGiftBox" aria-label="Periksa hadiah rahasia">
+            <span class="real-gift-lid"></span><span class="real-gift-body"></span><span class="real-gift-ribbon"></span><span class="real-gift-bow">♡</span><span class="real-gift-glow">✦</span>
+          </button>
+        </div>
+        <h2>One more gift<br><em>is waiting for you.</em></h2>
+        <p class="real-gift-copy">Ada satu hadiah yang nggak bisa dikirim lewat layar. Aku ingin memberikannya langsung, saat kamu sudah berada di Bandung.</p>
+        <button class="primary-btn" id="checkBandung">Apakah hadiahnya sudah siap?</button>
+        <div class="gift-lock-message" id="giftLockMessage" aria-live="polite">
+          <span class="lock-icon">🔒</span>
+          <b>Masih ada sedikit waktu...</b>
+          <p>Hadiah ini akan terbuka saat kamu sudah sampai di Bandung. Untuk sekarang, simpan rasa penasarannya dulu, ya. ♡</p>
+        </div>
+        <div class="gift-unlocked-message" id="giftUnlockedMessage" hidden>
+          <span class="unlock-sparkle">✧ 🎁 ✧</span>
+          <h3>Welcome to Bandung, birthday girl!</h3>
+          <p>Nadine, hadiah kecil ini sudah menunggumu. Sekarang tinggal satu hal: temui aku, karena ada sesuatu yang ingin aku berikan langsung kepadamu.</p>
+          <p class="gift-signature">Dari seseorang yang selalu mendoakanmu — Rifqi</p>
+        </div>
+        <p class="location-note">Pengecekan lokasi hanya berjalan jika kamu mengizinkan browser mengakses lokasi perangkat. Lokasi tidak disimpan oleh halaman ini.</p>
+      </div>
+    </section>
+
+    <section class="finale section story-slide" id="finale" data-slide="8" aria-label="Halaman 7: Penutup">
+      <div class="finale-flower">✿</div><p class="eyebrow">ONE LAST WISH</p><h2>Keep blooming,<br><em>Nadine.</em></h2>
+      <p>Semoga usia 20 menjadi bab yang lembut, berani, dan penuh hal baik. Dunia masih punya banyak kejutan indah untukmu.</p>
+      <div class="final-sign">Dari seseorang yang selalu mendoakanmu - <b>Rifqi</b></div>
+      <p class="final-extra">Teruslah tumbuh, teruslah mencoba, dan jangan lupa menikmati perjalananmu sendiri. Kamu pantas mendapatkan banyak hal baik, hari ini dan seterusnya.</p>
+      <div class="confetti-line">♡　✿　✧　♡　✿　✧　♡</div>
+    </section>
+  </main>
+
+  <footer class="story-footer">made with ♡ for Nadine · 20 looks lovely on you</footer>
+
+  <div class="story-controls" aria-label="Navigasi halaman">
+    <button class="story-nav prev" id="prevSlide" type="button" aria-label="Halaman sebelumnya">←</button>
+    <div class="story-progress">
+      <div class="progress-track"><span id="progressFill"></span></div>
+      <div class="progress-label"><span id="slideCounter">01 / 09</span><span id="slideName">A little beginning</span></div>
+    </div>
+    <button class="story-nav next" id="nextSlide" type="button" aria-label="Halaman berikutnya">→</button>
+  </div>
+  <div class="swipe-hint" id="swipeHint">Geser untuk melanjutkan <span>↑</span></div>
+
+  <div class="lightbox" id="lightbox" hidden><button id="lightboxClose" aria-label="Tutup foto">×</button><img id="lightboxImage" src="" alt=""><p id="lightboxCaption"></p></div>
+  <audio id="bgMusic" src="audio/lagu-ulang-tahun.mp3" autoplay loop preload="auto" playsinline></audio>
+  <script src="js/script.js"></script>
+</body>
+</html>
